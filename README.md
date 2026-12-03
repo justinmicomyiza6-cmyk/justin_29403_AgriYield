@@ -328,22 +328,33 @@ Additional SQL analysis includes JOIN operations, GROUP BY summaries, and subque
 | Phase II | Data Understanding and Database Design | Completed |
 | Phase III | Oracle PDB Creation and Configuration | Completed |
 | Phase IV | Table Creation, Data Loading and Validation | Completed |
+| Phase V | PL/SQL Development, Analytics and Testing | Completed |
 
-**Current milestone:** Phase IV database implementation and validation.
+**Current milestone:** Phase V PL/SQL development and testing completed.
+
+### Phase V Deliverables
+
+- Stored procedures for agricultural observation management.
+- Functions for country lookup, average yield calculation and observation validation.
+- `PKG_AGRIYIELDS` package with public and private subprograms.
+- Explicit cursor with BULK COLLECT processing.
+- Five analytical queries using Oracle window functions.
+- Exception handling and transaction rollback verification.
+- Functional test scripts and execution evidence.
+- Phase V documentation in `plsql/README.md`.
+
+All nine standalone and packaged PL/SQL objects were verified as VALID.
+
+The final database contains 4,041 agricultural observations across 18 countries, 6 crops, 3 agricultural elements and 15 years.
 
 ## 9. Future Development
 
-The next development activities include:
-
-- Implementing PL/SQL procedures, functions, cursors, triggers, and packages.
-- Developing agricultural reporting and decision-support operations.
-- Connecting the Oracle database to Microsoft Power BI.
-- Building interactive dashboards for crop production, harvested area, and yield analysis.
+- Connect the Oracle database to Microsoft Power BI.
+- Develop interactive dashboards for crop production, harvested area and yield analysis.
+- Expand agricultural reporting and decision-support capabilities.
 
 ## 10. Conclusion
 
-AgriYield has progressed from business process modeling and logical database design to a working Oracle 21c database implementation.
+AgriYield has progressed through five implementation phases, from business process modeling and database design to a working Oracle 21c database with PL/SQL business operations, analytical queries, exception handling and transaction management.
 
-The Phase IV implementation provides six related tables, 4,041 agricultural observations, integrity constraints, controlled delete rules, indexes, reporting views, and data-validation procedures.
-
-The resulting database provides a structured foundation for further PL/SQL development, agricultural analysis, and Power BI visualization.
+The completed system provides a structured foundation for agricultural analysis and future Power BI visualization.
