@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Lxn620EqHOyWevf202M9">
+    <mxGraphModel dx="2544" dy="2636" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-11" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;1. DATA SOURCE&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;FAOSTAT Dataset&lt;br&gt;18 Countries | 6 Crops&lt;br&gt;2010–2024&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="160" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-12" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;2. DATA UNDERSTANDING &amp;amp; DESIGN&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Data profiling&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Quality assessment&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Database schema design&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="180" x="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-13" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;3. ORACLE DATABASE&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Oracle Database 21c&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;PDB: &lt;code&gt;B_29403_JUSTIN_AGRI_DB&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Schema: &lt;code&gt;JUSTIN_ADMIN&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="410" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-16" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;4. DATA CLEANING &amp;amp; LOADING&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Staging tables&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Data validation&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;4,041 observations&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Quality audit&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="660" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-17" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;5. PL/SQL BUSINESS LOGIC&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Packages and procedures&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Functions and calculations&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Crop production analysis&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Yield analysis&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="920" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-18" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;6. SECURITY, RULES &amp;amp; AUDITING&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Triggers and validation&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;User privileges&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;DML audit&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Transaction control&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="1180" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-19" edge="1" parent="1" source="XJ3rIQG5fTJ1H_hK7nzs-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XJ3rIQG5fTJ1H_hK7nzs-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;7. INNOVATION TOOL&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Microsoft Power BI Desktop&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Oracle live data connection&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Interactive dashboard&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;KPI cards and slicers&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="1440" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;p&gt;&lt;strong&gt;8. RESULTS &amp;amp; END USERS&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Interactive dashboards&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Agricultural insights&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Crop performance analysis&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Decision support&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="1710" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="XJ3rIQG5fTJ1H_hK7nzs-20" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=18;" value="&lt;h1&gt;&lt;b&gt;&lt;u&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 43px;&quot;&gt;AgriYield: End-to-End Data Pipeline&lt;/font&gt;&lt;/u&gt;&lt;/b&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="40" width="870" x="610" y="-130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -49,9 +49,8 @@ The dataset contains 4,041 records and 15 columns.
 | Flag | Description | Count |
 |---|---|---:|
 | A | Official value | 2,328 |
-| E | Estimated value | 824 |
+| E | Estimated value | 825 |
 | I | Value imputed by a receiving agency | 562 |
 | X | Value from external organization | 290 |
 | M | Missing value; data cannot exist | 36 |
 
-One record remains unaccounted for in the flag counts and requires verification.

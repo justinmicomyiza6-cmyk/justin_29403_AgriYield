@@ -35,6 +35,9 @@ Farmers and agricultural decision-makers need reliable information to understand
 Website: [https://www.fao.org/faostat/](https://www.fao.org/faostat/)
 
 The project uses crop production statistics, including production quantities, harvested areas, and yields.
+Dataset file: FAOSTAT_data_en_11-18-2026.csv
+Dataset size: 615,970 bytes (approximately 601.5 KiB).
+Verified flag counts (4,041 records): A=2,328; E=825; I=562; X=290; M=36.
 
 **Data limitation:** The analysis uses available historical and country-level statistics. It does not claim to represent individual farm-level production.
 
@@ -329,8 +332,9 @@ Additional SQL analysis includes JOIN operations, GROUP BY summaries, and subque
 | Phase III | Oracle PDB Creation and Configuration | Completed |
 | Phase IV | Table Creation, Data Loading and Validation | Completed |
 | Phase V | PL/SQL Development, Analytics and Testing | Completed |
+| Phase VI | Triggers, Security and Auditing | Completed |
 
-**Current milestone:** Phase V PL/SQL development and testing completed.
+**Current milestone:** Phase VII documentation, innovation and final presentation in progress.
 
 ### Phase V Deliverables
 
