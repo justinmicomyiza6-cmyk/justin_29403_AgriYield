@@ -1,0 +1,105 @@
+
+TKPROF: Release 21.0.0.0.0 - Development on Thu Dec 10 23:12:29 2026
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Trace file: C:\PLSQL\diag\rdbms\orcl21\orcl21\trace\orcl21_ora_21196_AGRI_TXN2.trc
+Sort options: exeela  fchela  prsela  
+********************************************************************************
+count    = number of times OCI procedure was executed
+cpu      = cpu time in seconds executing 
+elapsed  = elapsed time in seconds executing
+disk     = number of physical reads of buffers from disk
+query    = number of buffers gotten for consistent read
+current  = number of buffers gotten in current mode (usually for update)
+rows     = number of rows processed by the fetch or execute call
+********************************************************************************
+
+SELECT c.COUNTRY_NAME,
+       cr.ITEM_NAME,
+       SUM(cs.NUMERIC_VALUE) AS TOTAL_PRODUCTION
+FROM CROP_STATISTICS cs
+JOIN COUNTRIES c
+  ON c.AREA_CODE_M49 = cs.AREA_CODE_M49
+JOIN CROPS cr
+  ON cr.ITEM_CODE_CPC = cs.ITEM_CODE_CPC
+JOIN AGRICULTURAL_ELEMENTS ae
+  ON ae.ELEMENT_CODE = cs.ELEMENT_CODE
+WHERE cs.ELEMENT_CODE = 5510
+  AND cs.YEAR_CODE = 2024
+GROUP BY c.COUNTRY_NAME, cr.ITEM_NAME
+ORDER BY c.COUNTRY_NAME, cr.ITEM_NAME
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.00       0.00          0         32          0          91
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.00       0.00          0         32          0          91
+
+Misses in library cache during parse: 0
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+        91         91         91  SORT GROUP BY (cr=32 pr=0 pw=0 time=3679 us starts=1 cost=13 size=4158 card=77)
+        91         91         91   HASH JOIN  (cr=32 pr=0 pw=0 time=3562 us starts=1 cost=12 size=4914 card=91)
+        91         91         91    MERGE JOIN  (cr=24 pr=0 pw=0 time=498 us starts=1 cost=10 size=3640 card=91)
+         6          6          6     TABLE ACCESS BY INDEX ROWID CROPS (cr=2 pr=0 pw=0 time=124 us starts=1 cost=2 size=96 card=6)
+         6          6          6      INDEX FULL SCAN PK_CROPS (cr=1 pr=0 pw=0 time=26 us starts=1 cost=1 size=0 card=6)(object id 75811)
+        91         91         91     SORT JOIN (cr=22 pr=0 pw=0 time=343 us starts=6 cost=8 size=2184 card=91)
+        91         91         91      TABLE ACCESS FULL CROP_STATISTICS (cr=22 pr=0 pw=0 time=318 us starts=1 cost=7 size=2184 card=91)
+        18         18         18    VIEW  index$_join$_002 (cr=8 pr=0 pw=0 time=1738 us starts=1 cost=2 size=252 card=18)
+        18         18         18     HASH JOIN  (cr=8 pr=0 pw=0 time=1736 us starts=1)
+        18         18         18      INDEX FAST FULL SCAN PK_COUNTRIES (cr=4 pr=0 pw=0 time=54 us starts=1 cost=1 size=252 card=18)(object id 75810)
+        18         18         18      INDEX FAST FULL SCAN UQ_COUNTRIES_COUNTRY_NAME (cr=4 pr=0 pw=0 time=26 us starts=1 cost=1 size=252 card=18)(object id 75816)
+
+
+
+
+********************************************************************************
+
+OVERALL TOTALS FOR ALL NON-RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.00       0.00          0         32          0          91
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.00       0.00          0         32          0          91
+
+Misses in library cache during parse: 0
+
+
+OVERALL TOTALS FOR ALL RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        0      0.00       0.00          0          0          0           0
+Execute      0      0.00       0.00          0          0          0           0
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        0      0.00       0.00          0          0          0           0
+
+Misses in library cache during parse: 0
+
+    1  user  SQL statements in session.
+    0  internal SQL statements in session.
+    1  SQL statements in session.
+********************************************************************************
+Trace file: C:\PLSQL\diag\rdbms\orcl21\orcl21\trace\orcl21_ora_21196_AGRI_TXN2.trc
+Trace file compatibility: 12.2.0.0
+Sort options: exeela  fchela  prsela  
+       1  session in tracefile.
+       1  user  SQL statements in trace file.
+       0  internal SQL statements in trace file.
+       1  SQL statements in trace file.
+       1  unique SQL statements in trace file.
+      68  lines in trace file.
+       7  elapsed seconds in trace file.
+
+
