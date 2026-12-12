@@ -2,256 +2,167 @@
 
 ## Student Information
 
-- **Student:** Justin Micomyiza
-- **Student ID:** 29403
-- **Group:** B
-- **Course:** INSY 8311 – Database Development with PL/SQL
-- **Academic Year:** 2026–2027
-
-## Project Overview
-
-- **Project Domain:** Agriculture
-- **Database:** Oracle Database 21c
-- **Programming Language:** SQL and PL/SQL
-- **Innovation Tool:** Microsoft Power BI
-- **Project Name:** AgriYield – Crop Yield Analysis and Agricultural Decision Support System
-
-## 1. Problem Statement
-
-Farmers and agricultural decision-makers need reliable information to understand crop production trends and identify crops with low yields. AgriYield stores and analyzes crop production, harvested area, and yield data across different crops, countries, and years, generating reports and insights to support better agricultural decisions.
-
-## 2. Project Objectives
-
-- Store agricultural production data in an Oracle database.
-- Analyze crop yields across different years and regions.
-- Identify trends and variations in crop production.
-- Generate reports to support agricultural decision-making.
-- Visualize agricultural performance using Power BI.
-
-## 3. Data Source
-
-**FAOSTAT – Food and Agriculture Organization Corporate Statistical Database**
-
-Website: [https://www.fao.org/faostat/](https://www.fao.org/faostat/)
-
-The project uses crop production statistics, including production quantities, harvested areas, and yields.
-Dataset file: FAOSTAT_data_en_11-18-2026.csv
-Dataset size: 615,970 bytes (approximately 601.5 KiB).
-Verified flag counts (4,041 records): A=2,328; E=825; I=562; X=290; M=36.
-
-**Data limitation:** The analysis uses available historical and country-level statistics. It does not claim to represent individual farm-level production.
-
-## 4. Database Structure
-
-The database consists of six related tables:
-
-1. COUNTRIES
-2. CROPS
-3. AGRICULTURAL_ELEMENTS
-4. AGRICULTURAL_YEARS
-5. DATA_QUALITY_FLAGS
-6. CROP_STATISTICS
-
-The five reference tables are connected to the central CROP_STATISTICS table through foreign-key relationships.
-
-## 5. Planned PL/SQL Features
-
-- Stored procedures
-- Functions
-- Explicit and implicit cursors
-- Database triggers
-- PL/SQL packages
-- Exception handling
-- Data validation and reporting
-
-## 6. Planned Innovation
-
-An interactive Microsoft Power BI dashboard connected to Oracle Database. It will display crop production trends, compare yields, and highlight agricultural performance indicators.
-
-## 7. References
-
-- Food and Agriculture Organization (FAO): [https://www.fao.org/faostat/](https://www.fao.org/faostat/)
-- Oracle Database Documentation: [https://docs.oracle.com/en/database/](https://docs.oracle.com/en/database/)
-
----
-
-# Project Implementation and Progress
-
-## Phase I – Business Process Modeling
-
-### 1. Business Process
-
-**Agricultural Data Collection, Validation, Storage and Reporting**
-
-AgriYield follows a structured process for collecting agricultural statistics from FAOSTAT, validating the records, storing approved data in an Oracle Database, analyzing crop performance, and presenting findings through Power BI dashboards.
-
-### 2. Modeling Tool
-
-**Tool:** diagrams.net (draw.io)
-
-**Published Business Process Diagram:**
-
-[View AgriYield Business Process Diagram](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=AgriYield_Business_Process_29403.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1wpEvfcHa1U6DIcBEGvG-MkkZziMriVmn%26export%3Ddownload#%7B%22pageId%22%3A%22agriyield-phase1%22%7D)
-
-### 3. Phase I Documentation
-
-| Document | Description |
+| Item | Details |
 |---|---|
-| [Business Process Diagram](https://github.com/justinmicomyiza6-cmyk/justin_29403_AgriYield/blob/main/docs/business_process/business_process_diagram.pdf) | PDF version of the BPMN diagram |
-| [Full Business Process Documentation](https://github.com/justinmicomyiza6-cmyk/justin_29403_AgriYield/blob/main/docs/business_process/business_process_explanation.pdf) | Complete Phase I explanation and documentation |
-| [One-Page Business Process Explanation](https://github.com/justinmicomyiza6-cmyk/justin_29403_AgriYield/blob/main/docs/business_process/business_process_one_page_explanation.pdf) | Concise explanation of the business process |
+| Student | Justin Micomyiza |
+| Student ID | 29403 |
+| Group | B |
+| Course | INSY 8311 – Database Development with PL/SQL |
+| Academic Year | 2026–2027 |
+| Project Domain | Agriculture |
+| Database | Oracle Database 21c |
+| Programming Language | SQL and PL/SQL |
+| Innovation Tool | Microsoft Power BI |
 
-### 4. Main Actors
+## 1. Project Overview
 
-- Data Administrator
-- Oracle Database
-- Agricultural Data Analyst
-- Power BI
-- Agricultural Decision-Maker
-- FAOSTAT (External Data Provider)
+AgriYield is an agricultural data analysis and decision-support system designed to organize, validate, store, and analyze crop production statistics. It uses FAOSTAT data in an Oracle relational database and applies SQL and PL/SQL business logic to support agricultural reporting and analysis.
 
-### 5. Data Operations
+The project also includes an interactive Power BI dashboard connected to the Oracle database to present crop production, harvested area, and yield indicators.
 
-The process includes creating, retrieving, and updating agricultural records. Invalid records are rejected or retained for review rather than routinely deleted.
+## 2. Problem Statement
 
-## Phase II – Data Understanding and Database Design
+Agricultural decision-makers need reliable information to understand crop production trends, compare agricultural performance, and identify variations in crop yields across countries and years.
 
-Phase II focused on understanding the FAOSTAT dataset, identifying data-quality issues, normalizing the database structure, and designing the logical database model.
+AgriYield addresses this need by providing a structured database, validated agricultural observations, reusable PL/SQL operations, analytical queries, database security controls, auditing, and visual reporting.
 
-### Dataset Summary
+## 3. Project Objectives
 
-- **Source:** FAOSTAT
-- **Total data records:** 4,041
-- **Countries or areas:** 18
-- **Crops:** 6
-- **Agricultural measurement elements:** 3
-- **Years:** 15 (2010–2024)
-- **Data-quality flags:** 5
+- Store agricultural production statistics in an Oracle database.
+- Analyze crop production, harvested area, and yield.
+- Compare agricultural performance across countries, crops, and years.
+- Apply database constraints and validation rules to maintain data integrity.
+- Develop reusable PL/SQL procedures, functions, packages, and triggers.
+- Implement security controls and database auditing.
+- Present agricultural indicators through an interactive Power BI dashboard.
 
-### Deliverables
+## 4. Data Source and Dataset
 
-- [Dataset Card](data/dataset_card.md)
-- [Normalization Documentation](docs/design/normalization.md)
-- [Original Entity Relationship Diagram](docs/design/erd.png)
+**Source:** Food and Agriculture Organization Corporate Statistical Database (FAOSTAT).
+
+- [FAOSTAT website](https://www.fao.org/faostat/)
+- [FAOSTAT Crops and Livestock Products](https://www.fao.org/faostat/en/#data/QCL)
+
+**Dataset file:** `FAOSTAT_data_en_11-18-2026.csv`
+
+| Dataset characteristic | Verified value |
+|---|---:|
+| Data records | 4,041 |
+| Source columns | 15 |
+| Countries or areas | 18 |
+| Crops | 6 |
+| Agricultural elements | 3 |
+| Years | 15 (2010–2024) |
+| Data-quality flags | 5 |
+| File size | 615,970 bytes (approximately 601.5 KiB) |
+
+**Crops analyzed:** Bananas, Beans (dry), Cassava (fresh), Maize (corn), Rice, and Sorghum.
+
+**Agricultural elements:** Area harvested (ha), Production (t), and Yield (kg/ha).
+
+**Verified data-quality flag counts:**
+
+| Flag | Records |
+|---|---:|
+| A | 2,328 |
+| E | 825 |
+| I | 562 |
+| X | 290 |
+| M | 36 |
+| **Total** | **4,041** |
+
+The 36 missing numeric observations were retained rather than incorrectly converted to zero or discarded.
+
+**Data limitation:** The project analyzes available country-level agricultural statistics. It does not claim to represent individual farm-level production or establish causal relationships.
+
+## 5. Database Design
+
+The relational database contains six principal tables:
+
+| Table | Purpose |
+|---|---|
+| `COUNTRIES` | Stores country and area information |
+| `CROPS` | Stores crop reference information |
+| `AGRICULTURAL_ELEMENTS` | Defines agricultural measurement elements and units |
+| `AGRICULTURAL_YEARS` | Stores agricultural reporting years |
+| `DATA_QUALITY_FLAGS` | Stores FAOSTAT data-quality flags |
+| `CROP_STATISTICS` | Stores agricultural observations |
+
+The five reference tables are related to the central `CROP_STATISTICS` table through foreign-key relationships.
+
+The database design uses primary keys, foreign keys, unique constraints, check constraints, and appropriate normalization to support data integrity.
+
+**Design documentation:**
 - [Data Dictionary](docs/design/data_dictionary.md)
+- [Normalization Documentation](docs/design/normalization.md)
+- [Entity Relationship Diagram](docs/design/erd.png)
+- [Original ERD](docs/design/AgriYield_PhaseIV_ERD.drawio)
+
+## 6. Project Implementation
+
+### Phase I – Business Process Modeling
+
+**Status: Completed**
+
+This phase modeled the agricultural data workflow, from collecting FAOSTAT statistics through validation, database storage, analysis, and reporting.
+
+**Modeling tool:** diagrams.net (draw.io).
+
+Deliverables:
+- [Business Process Diagram (PDF)](docs/business_process/AgriYield_Business_Process_29403.drawio.pdf)
+- [Full Business Process Explanation](docs/business_process/business_process_explanation.pdf)
+- [One-Page Business Process Explanation](docs/business_process/business_process_one_page_explanation.pdf)
+
+### Phase II – Data Understanding and Database Design
+
+**Status: Completed**
+
+This phase involved understanding the FAOSTAT dataset, inspecting data quality, identifying entities and relationships, and preparing the logical database design.
+
+Deliverables:
+- [Dataset Card](data/dataset_card.md)
 - [Raw Dataset](data/raw/FAOSTAT_data_en_11-18-2026.csv)
+- [Normalization Documentation](docs/design/normalization.md)
+- [Data Dictionary](docs/design/data_dictionary.md)
+- [ERD](docs/design/erd.png)
 
-## Phase III – Oracle Database and PDB Creation
+### Phase III – Oracle Database and PDB Creation
 
-This phase covers the creation and configuration of the Oracle 21c Pluggable Database (PDB) for AgriYield.
+**Status: Completed**
 
-### Database Configuration
+The Oracle 21c environment and AgriYield Pluggable Database were configured.
 
-- **PDB Name:** `B_29403_JUSTIN_AGRI_DB`
-- **Administrator:** `JUSTIN_ADMIN`
-- **Data Tablespace:** `AGRIYIELD_DATA` (100 MB, autoextend enabled, maximum 1 GB)
-- **Index Tablespace:** `AGRIYIELD_IDX` (50 MB, autoextend enabled, maximum 500 MB)
-- **Temporary Tablespace:** `AGRIYIELD_TEMP` (50 MB, autoextend enabled, maximum 500 MB)
-- **Archive Logging:** Enabled (ARCHIVELOG mode)
-- **Enterprise Manager Express:** Configured on HTTPS port `5503`
-
-### Deliverables
-
-- [Database Setup SQL Scripts](database/setup/)
-- [Database Configuration Evidence and Screenshots](database/screenshots/)
-
-## Phase IV – Table Creation, Data Loading and Validation
-
-Phase IV implemented the physical Oracle database structure, loaded the FAOSTAT dataset, enforced integrity constraints, created indexes and views, and tested database behavior.
-
-### 1. Table Creation and Constraints
-
-Six Oracle tables were created:
-
-- COUNTRIES
-- CROPS
-- AGRICULTURAL_ELEMENTS
-- AGRICULTURAL_YEARS
-- DATA_QUALITY_FLAGS
-- CROP_STATISTICS
-
-The database includes:
-
-- Primary-key constraints.
-- Foreign-key constraints.
-- Unique constraints.
-- NOT NULL constraints.
-- CHECK constraints.
-- A composite primary key on CROP_STATISTICS.
-
-All 28 constraints were verified as ENABLED and VALIDATED.
-
-### 2. Foreign-Key Delete Rules
-
-Three delete behaviors were implemented and tested:
-
-| Parent Table | Delete Rule | Result |
-|---|---|---|
-| CROPS | ON DELETE CASCADE | Related crop observations are deleted |
-| DATA_QUALITY_FLAGS | ON DELETE SET NULL | Related observations remain, with flag_code set to NULL |
-| COUNTRIES | NO ACTION | Deletion is prevented when observations reference the country |
-| AGRICULTURAL_ELEMENTS | NO ACTION | Deletion is prevented when observations reference the element |
-| AGRICULTURAL_YEARS | NO ACTION | Deletion is prevented when observations reference the year |
-
-Oracle uses NO ACTION behavior by default when no alternative delete clause is specified.
-
-### 3. Indexing Strategy
-
-Seven indexes were created in the `AGRIYIELD_IDX` tablespace:
-
-| Index | Type |
+| Configuration | Value |
 |---|---|
-| IDX_CS_AREA | Single-column |
-| IDX_CS_CROP | Single-column |
-| IDX_CS_ELEMENT | Single-column |
-| IDX_CS_YEAR | Single-column |
-| IDX_CS_FLAG | Single-column |
-| IDX_CS_CROP_YEAR | Composite |
-| IDX_COUNTRIES_UPPER_NAME | Function-based |
+| PDB | `B_29403_JUSTIN_AGRI_DB` |
+| Administrator | `JUSTIN_ADMIN` |
+| Data tablespace | `AGRIYIELD_DATA` |
+| Index tablespace | `AGRIYIELD_IDX` |
+| Temporary tablespace | `AGRIYIELD_TEMP` |
+| Archive logging | Enabled |
+| Enterprise Manager Express | HTTPS port `5503` |
 
-Execution-plan analysis demonstrated the use of the composite index `IDX_CS_CROP_YEAR`.
+Deliverables:
+- [Database Setup Scripts](database/setup/)
+- [Database Configuration Evidence](database/screenshots/)
 
-For the tested crop-and-year query:
+### Phase IV – Table Creation, Data Loading and Validation
 
-- Index range scan estimated cost: 1
-- Full table scan estimated cost: 7
+**Status: Completed**
 
-These are Oracle optimizer cost estimates, not measured execution times.
+Six relational tables were created, and the FAOSTAT dataset was staged, cleaned, validated, and loaded into the final database tables.
 
-### 4. Database Views
+Implementation included:
+- Primary-key, foreign-key, unique, NOT NULL, and CHECK constraints.
+- Foreign-key delete behavior testing: CASCADE, SET NULL, and NO ACTION.
+- Seven indexes, including the composite index `IDX_CS_CROP_YEAR`.
+- Three views: `VW_AGRI_REPORTING`, `VW_CROP_YEAR_SUMMARY`, and `VW_AGRI_READONLY`.
+- Raw and cleaned staging tables.
+- Data-type conversion, duplicate inspection, missing-value inspection, and year validation.
 
-Three views were created:
+**Verified database row counts:**
 
-| View | Purpose |
-|---|---|
-| VW_AGRI_REPORTING | Combines agricultural observations with country, crop, element, year, and flag information |
-| VW_CROP_YEAR_SUMMARY | Provides grouped crop and year summaries |
-| VW_AGRI_READONLY | Provides read-only access to crop statistics |
-
-All three views were successfully queried.
-
-### 5. Data Staging and Cleaning
-
-The original FAOSTAT CSV file was first imported into the staging table `STG_FAOSTAT_RAW`, with all 15 source columns stored as text.
-
-The data was then processed into the typed staging table `STG_FAOSTAT_CLEAN`.
-
-Cleaning and inspection included:
-
-- Whitespace inspection and trimming.
-- Data-type conversion.
-- Duplicate-record inspection.
-- Missing numeric-value inspection.
-- Year consistency checks.
-- Required-field checks.
-
-The source contained 36 missing numeric values, all associated with flag M. These observations were retained.
-
-### 6. Data Loading Results
-
-The reference tables were populated before the central observation table to maintain referential integrity.
-
-| Table | Loaded Records |
+| Table | Records |
 |---|---:|
 | COUNTRIES | 18 |
 | CROPS | 6 |
@@ -260,105 +171,206 @@ The reference tables were populated before the central observation table to main
 | DATA_QUALITY_FLAGS | 5 |
 | CROP_STATISTICS | 4,041 |
 
-The raw staging table, cleaned staging table, and final CROP_STATISTICS table each contain 4,041 records.
+The tested composite-index execution plan had an estimated optimizer cost of 1, compared with 7 for the full table scan. These are optimizer cost estimates, not measured execution times.
 
-### 7. Constraint and Delete-Rule Testing
+Deliverables:
+- [Database DDL](database/ddl/)
+- [Database DML](database/dml/)
+- [Database Tests](database/tests/)
+- [SQL Analysis Queries](queries/)
+- [Database Screenshots](database/screenshots/)
 
-The database tests demonstrated the enforcement of:
+### Phase V – PL/SQL Development, Analytics and Testing
 
-- Primary-key constraints.
-- Unique constraints.
-- NOT NULL constraints.
-- CHECK constraints.
-- Foreign-key constraints.
-- CASCADE behavior.
-- SET NULL behavior.
-- NO ACTION behavior.
+**Status: Completed**
 
-Invalid operations produced the expected Oracle errors, and temporary test records were cleaned up.
+This phase implemented reusable PL/SQL business logic for managing and analyzing agricultural observations.
 
-### 8. Validation and Analysis
+Implemented components include:
+- `PKG_AGRIYIELDS` package and package body.
+- `FN_GET_COUNTRY_NAME`.
+- `FN_GET_CROP_YEAR_AVERAGE`.
+- `FN_VALIDATE_OBSERVATION`.
+- `PRC_ADD_CROP_OBSERVATION`.
+- `PRC_BULK_CROP_SUMMARY`.
+- `PRC_DELETE_CROP_OBSERVATIONS`.
+- `PRC_UPDATE_CROP_OBSERVATION`.
 
-Validation confirmed:
-
-- No duplicate composite primary keys.
-- No year mismatches.
-- No incomplete required source records.
-- No missing parent references in loaded observations.
-- All implemented constraints are ENABLED and VALIDATED.
-- The expected table row counts were maintained after testing.
-
-Additional SQL analysis includes JOIN operations, GROUP BY summaries, and subqueries.
-
-### 9. Phase IV Deliverables
-
-| Directory | Contents |
-|---|---|
-| `database/ddl/` | Table creation, constraints, indexes, and views |
-| `database/dml/` | Staging import, cleaning, and table loading |
-| `database/tests/` | Constraint tests, delete-rule tests, and validation scripts |
-| `database/screenshots/` | Database setup, loading, testing, and execution-plan evidence |
-| `docs/design/` | ERD diagrams and updated data dictionary |
-| `queries/` | SQL analysis and demonstration queries |
-
-### Main Phase IV Scripts
-
-- `database/ddl/01_create_tables.sql`
-- `database/ddl/02_constraints.sql`
-- `database/ddl/03_indexes.sql`
-- `database/ddl/04_views.sql`
-- `database/dml/05_staging_load.sql`
-- `database/dml/06_clean.sql`
-- `database/dml/07_load_tables.sql`
-- `database/tests/08_constraint_tests.sql`
-- `database/tests/09_cascade_tests.sql`
-- `database/tests/10_validation.sql`
-- `queries/phase4_analysis.sql`
-
-### Phase IV Screenshots
-
-- `08_constraint_tests.png`
-- `09_delete_rule_tests.png`
-- `10_final_row_counts.png`
-- `11_index_execution_plan.png`
-- `12_full_table_scan_plan.png`
-
-## 8. Project Status
-
-| Phase | Description | Status |
-|---|---|---|
-| Phase I | Business Process Modeling | Completed |
-| Phase II | Data Understanding and Database Design | Completed |
-| Phase III | Oracle PDB Creation and Configuration | Completed |
-| Phase IV | Table Creation, Data Loading and Validation | Completed |
-| Phase V | PL/SQL Development, Analytics and Testing | Completed |
-| Phase VI | Triggers, Security and Auditing | Completed |
-
-**Current milestone:** Phase VII documentation, innovation and final presentation in progress.
-
-### Phase V Deliverables
-
-- Stored procedures for agricultural observation management.
-- Functions for country lookup, average yield calculation and observation validation.
-- `PKG_AGRIYIELDS` package with public and private subprograms.
-- Explicit cursor with BULK COLLECT processing.
-- Five analytical queries using Oracle window functions.
-- Exception handling and transaction rollback verification.
-- Functional test scripts and execution evidence.
-- Phase V documentation in `plsql/README.md`.
+Additional implementation:
+- Explicit cursor processing and BULK COLLECT.
+- Exception handling and custom application errors.
+- Transaction management and rollback testing.
+- Analytical SQL queries using Oracle window functions.
+- Functional tests for adding, updating, deleting, validating, and summarizing observations.
 
 All nine standalone and packaged PL/SQL objects were verified as VALID.
 
-The final database contains 4,041 agricultural observations across 18 countries, 6 crops, 3 agricultural elements and 15 years.
+Deliverables:
+- [PL/SQL Documentation](plsql/README.md)
+- [PL/SQL Scripts](plsql/)
+- [SQL Analysis Queries](queries/)
 
-## 9. Future Development
+### Phase VI – Triggers, Security and Auditing
 
-- Connect the Oracle database to Microsoft Power BI.
-- Develop interactive dashboards for crop production, harvested area and yield analysis.
-- Expand agricultural reporting and decision-support capabilities.
+**Status: Completed**
 
-## 10. Conclusion
+This phase focused on protecting database operations, enforcing access restrictions, and recording relevant database activity.
 
-AgriYield has progressed through five implementation phases, from business process modeling and database design to a working Oracle 21c database with PL/SQL business operations, analytical queries, exception handling and transaction management.
+Implementation and testing covered:
+- Database trigger implementation and testing.
+- User access and privilege restrictions.
+- Denied unauthorized table-creation attempts.
+- Employee access control testing.
+- SQL injection test scenarios.
+- Audit logging and verification of recorded activity.
+- Restricted access to audit information.
+- Transaction and database security behavior.
 
-The completed system provides a structured foundation for agricultural analysis and future Power BI visualization.
+Evidence is available in the project screenshots:
+
+- `Phase6_Create_Table_Denied.png`
+- `Phase6_Employee_Access.png`
+- `Phase6_SQL_Injection_Test.png`
+- `Phase6_Audit_Log.png`
+- `Phase6_Audit_Access_Denied.png`
+
+See the [`screenshots/`](screenshots/) directory for the evidence.
+
+### Phase VII – Documentation, Innovation and Final Presentation
+
+**Status: Completed**
+
+This phase consolidated the project documentation, developed the Power BI innovation, prepared the end-to-end data pipeline diagram, and produced the final project presentation.
+
+#### Power BI Innovation
+
+The project includes an Oracle-connected Microsoft Power BI dashboard using the `VW_AGRI_REPORTING` database view.
+
+**Database connection:**
+- Database: Oracle Database 21c
+- Server: `localhost:1522/B_29403_JUSTIN_AGRI_DB`
+- Schema: `JUSTIN_ADMIN`
+- Reporting view: `VW_AGRI_REPORTING`
+
+**Dashboard features:**
+- Total Production (tonnes) KPI.
+- Total Harvested Area (ha) KPI.
+- Average Crop Yield (kg/ha) KPI.
+- Production trends by year.
+- Crop performance comparisons.
+- Country comparisons.
+- Interactive year, country, and crop slicers.
+
+The dashboard provides a visual interface for exploring agricultural performance across the selected countries, crops, and reporting years.
+
+**Power BI deliverables:**
+- [Power BI Dashboard File](innovation/AgriYield_Dashboard.pbix)
+- [Innovation Documentation](innovation/README.md)
+- [Dashboard Screenshot](screenshots/PowerBI_Dashboard.png)
+
+#### End-to-End Data Pipeline
+
+The pipeline diagram illustrates the complete flow from FAOSTAT data collection to agricultural analysis and decision support.
+
+Its stages include:
+1. Data source.
+2. Data understanding and database design.
+3. Oracle database.
+4. Data cleaning and loading.
+5. PL/SQL business logic.
+6. Security, rules, and auditing.
+7. Power BI innovation.
+8. Results and end users.
+
+Deliverables:
+- [Pipeline Diagram (PNG)](docs/pipeline/data_pipeline.png)
+- [Editable Pipeline Diagram (draw.io)](docs/pipeline/AgriYield_Data_Pipeline.drawio)
+
+#### Final Presentation
+
+The final project presentation summarizes the problem, objectives, database design, implementation phases, PL/SQL functionality, security, innovation, results, and future improvements.
+
+- [Download Final Project Presentation](docs/presentation/GrpB_29403_Justin_AgriYield_presentation.pptx)
+
+## 7. Project Status Summary
+
+| Phase | Description | Status |
+|---|---|---|
+| I | Business Process Modeling | Completed |
+| II | Data Understanding and Database Design | Completed |
+| III | Oracle PDB Creation and Configuration | Completed |
+| IV | Table Creation, Data Loading and Validation | Completed |
+| V | PL/SQL Development, Analytics and Testing | Completed |
+| VI | Triggers, Security and Auditing | Completed |
+| VII | Documentation, Innovation and Final Presentation | Completed |
+
+**Overall project status: All seven implementation phases completed.**
+
+## 8. Repository Structure
+
+```text
+AgriYield/
+├── data/
+│   ├── raw/
+│   └── dataset_card.md
+├── database/
+│   ├── setup/
+│   ├── ddl/
+│   ├── dml/
+│   ├── tests/
+│   └── screenshots/
+├── docs/
+│   ├── business_process/
+│   ├── design/
+│   ├── research/
+│   ├── proposal/
+│   ├── pipeline/
+│   └── presentation/
+├── innovation/
+│   ├── AgriYield_Dashboard.pbix
+│   └── README.md
+├── plsql/
+├── queries/
+├── screenshots/
+└── README.md
+```
+
+## 9. How to Access the Project
+
+1. Clone or download this repository.
+2. Configure Oracle Database 21c and the AgriYield PDB.
+3. Run the database setup, DDL, staging, loading, and validation scripts in the appropriate order.
+4. Review the PL/SQL scripts and execute the relevant tests.
+5. Open `innovation/AgriYield_Dashboard.pbix` using Microsoft Power BI Desktop.
+6. Configure the Oracle connection using an authorized database account and the appropriate Oracle client/provider.
+7. Review the dashboard and project documentation.
+
+**Important:** The Power BI report uses an Oracle database connection. The connection settings and data-refresh behavior depend on the local Power BI and Oracle environment. Database credentials should be configured locally and must not be committed to the repository.
+
+## 10. Limitations and Future Improvements
+
+Potential future improvements include:
+- Expanding the dataset to include additional countries, crops, and reporting years.
+- Incorporating more detailed regional and farm-level agricultural information where available.
+- Adding predictive analytics for crop yield estimation.
+- Developing additional agricultural performance indicators.
+- Improving automated data-refresh and reporting workflows.
+- Extending the dashboard with additional analytical views.
+
+## 11. Conclusion
+
+AgriYield delivers a structured agricultural data analysis and decision-support system built with Oracle Database 21c, SQL, PL/SQL, and Microsoft Power BI.
+
+The project progressed through seven implementation phases, covering business process modeling, data understanding, database design, database configuration, data loading and validation, PL/SQL business logic, security and auditing, and the final visualization and documentation.
+
+The resulting system contains 4,041 agricultural observations covering 18 countries or areas, six crops, three agricultural measurement elements, and 15 years from 2010 to 2024.
+
+By combining relational database design, reusable PL/SQL operations, data validation, security controls, auditing, and interactive reporting, AgriYield provides a foundation for exploring agricultural production and crop-yield trends.
+
+## 12. References
+
+- [FAOSTAT – Food and Agriculture Organization](https://www.fao.org/faostat/)
+- [FAOSTAT Crops and Livestock Products](https://www.fao.org/faostat/en/#data/QCL)
+- [Oracle Database Documentation](https://docs.oracle.com/en/database/)
+- [Microsoft Power BI Documentation](https://learn.microsoft.com/en-us/power-bi/)
+- [diagrams.net Documentation](https://www.diagrams.net/)
